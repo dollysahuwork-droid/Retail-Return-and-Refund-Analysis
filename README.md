@@ -235,3 +235,8 @@ The analysis highlights an important business reality: strong sales performance 
 By examining product ratings, return behaviour, category-wise profit leakage, refund exposure and product-level performance, this project explores how returns influence business outcomes.
 
 The objective is to move beyond reporting return percentages and focus on understanding their financial implications, identifying potential problem areas and supporting more informed business decisions.
+
+
+## Dashboard Preview
+
+![Retail Returns Dashboard](Retail_Return_Refund_Dashboard.png)
