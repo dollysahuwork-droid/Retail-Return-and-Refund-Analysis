@@ -236,7 +236,6 @@ By examining product ratings, return behaviour, category-wise profit leakage, re
 
 The objective is to move beyond reporting return percentages and focus on understanding their financial implications, identifying potential problem areas and supporting more informed business decisions.
 
-
 ## Dashboard Preview
 
-![Retail Returns Dashboard](Retail_Return_Refund_Dashboard.png)
+![Retail Returns & Refund Leakage Analysis](0fd9db02-4299-4656-a5be-b0749f096f3b.jpeg)
